@@ -6,7 +6,7 @@ About 2 hours of optional-but-recommended prep so the 3 hour session is spent bu
 
 Colab: open a notebook and run
 ```
-!git clone <this-repo-url>
+!git clone 
 %cd gpt-from-scratch-starter
 !python prep.py check env
 ```
@@ -47,7 +47,7 @@ Progress is saved in `progress.json` (local only, git-ignored). When the report 
 
 ## Note from AccioJob
 
-This kit comes from AccioJob, which also runs a 12-week Agentic Systems Fellowship for working engineers: https://acciojob.com/agentic-systems-fellowship . Optional. Nothing here depends on it.
+This kit comes from AccioJob, which also runs a 12-week Agentic Systems Fellowship for working engineers: https://acciojob.com/agentic-systems-fellowship . 
 
 ## Data
 
