@@ -10,4 +10,4 @@ Predict the next letter from only the current one. It is a 27x27 table of counts
 
 If you can do this, attention in the session will make sense: it is a smarter way to decide what to look at, in place of "only the previous letter".
 
-Exercise file: `exercises/p07_bigram.py`. Data: `data/names.txt` (~32k names, Karpathy's makemore dataset, MIT, see data/LICENSE-makemore.txt).
+Exercise file: `exercises/p07_bigram.py`. Data: `data/names.txt` (~28k Indian first names, cleaned from indic-name-forge, MIT). Following Karpathy's video? Use his list: `NAMES_FILE=data/names_makemore.txt python prep.py check bigram`. Licenses are in `data/`.

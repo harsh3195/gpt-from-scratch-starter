@@ -43,11 +43,16 @@ def env_hello_tensor():
     assert out.shape == (2, 2) and out.sum().item() == 30.0, "torch works but the hello-tensor maths is off. Reinstall torch."
 
 
+def names_path():
+    """data/names.txt (Indian names) by default. Set NAMES_FILE=data/names_makemore.txt for Karpathy's list."""
+    return os.path.join(ROOT, os.environ.get("NAMES_FILE", "data/names.txt"))
+
+
 def env_data():
-    p = os.path.join(ROOT, "data", "names.txt")
-    assert os.path.exists(p), "data/names.txt is missing. Re-clone the repo."
+    p = names_path()
+    assert os.path.exists(p), f"{p} is missing. Re-clone the repo."
     n = len(open(p).read().split())
-    assert n >= 30000, f"data/names.txt looks truncated ({n} names)."
+    assert n >= 20000, f"{os.path.basename(p)} looks truncated ({n} names)."
 
 
 # ---------------------------------------------------------------- 01 python
@@ -213,7 +218,7 @@ def sm_sample():
 
 # ---------------------------------------------------------------- 07 bigram
 def _words():
-    return open(os.path.join(ROOT, "data", "names.txt")).read().split()
+    return open(names_path()).read().split()
 
 
 def bg_counts():

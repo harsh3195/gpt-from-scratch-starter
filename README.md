@@ -51,4 +51,4 @@ This kit comes from AccioJob, which also runs a 12-week Agentic Systems Fellowsh
 
 ## Data
 
-`data/names.txt` is Karpathy's makemore names dataset (~32k names, MIT license, see `data/LICENSE-makemore.txt`).
+`data/names.txt`: ~28k Indian first names, cleaned by `scripts/clean_names.py` from the MIT-licensed [indic-name-forge](https://github.com/Shaurya-Sethi/indic-name-forge) list (raw copy in `data/raw/`). `data/names_makemore.txt`: Karpathy's makemore names (MIT), for following his video exactly: set `NAMES_FILE=data/names_makemore.txt`. Licenses: `data/LICENSE-*.txt`.

@@ -1,4 +1,4 @@
-data/names.txt is names.txt from https://github.com/karpathy/makemore (MIT License), redistributed under that license:
+data/names_makemore.txt is names.txt from https://github.com/karpathy/makemore (MIT License), redistributed under that license:
 
 MIT License
 
