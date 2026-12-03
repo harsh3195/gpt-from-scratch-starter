@@ -48,3 +48,7 @@ Progress is saved in `progress.json` (local only, git-ignored). When the report 
 ## Note from AccioJob
 
 This kit comes from AccioJob, which also runs a 12-week Agentic Systems Fellowship for working engineers: https://acciojob.com/agentic-systems-fellowship . Optional. Nothing here depends on it.
+
+## Data
+
+`data/names.txt` is Karpathy's makemore names dataset (~32k names, MIT license, see `data/LICENSE-makemore.txt`).

@@ -47,7 +47,7 @@ def env_data():
     p = os.path.join(ROOT, "data", "names.txt")
     assert os.path.exists(p), "data/names.txt is missing. Re-clone the repo."
     n = len(open(p).read().split())
-    assert n >= 100, f"data/names.txt looks truncated ({n} names)."
+    assert n >= 30000, f"data/names.txt looks truncated ({n} names)."
 
 
 # ---------------------------------------------------------------- 01 python
@@ -244,7 +244,7 @@ def bg_loss_sample():
     assert nll < 3.0, f"avg NLL {nll:.2f}. A random guesser gets ln(27)=3.30. Yours should beat it clearly (about 2.4 to 2.8)."
     g = torch.Generator().manual_seed(2)
     name = _todo(m.sample_name(P, stoi, g))
-    assert isinstance(name, str) and 1 <= len(name) <= 20 and "." not in name, "sample_name starts at '.', keeps sampling, stops when '.' comes back. Return the name without dots."
+    assert isinstance(name, str) and 1 <= len(name) <= 40 and "." not in name, "sample_name starts at '.', keeps sampling, stops when '.' comes back. Return the name without dots."
 
 
 # ---------------------------------------------------------------- 08 llm

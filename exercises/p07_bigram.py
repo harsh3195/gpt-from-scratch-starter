@@ -1,5 +1,5 @@
 """Topic: bigram. Predict the next letter from only the current letter. Run:  python prep.py check bigram
-data/names.txt has one name per line (lowercase)."""
+data/names.txt: ~32,000 real names, one per line, lowercase (from Karpathy's makemore, MIT)."""
 import torch
 
 
