@@ -44,8 +44,7 @@ def env_hello_tensor():
 
 
 def names_path():
-    """data/names.txt (Indian names) by default. Set NAMES_FILE=data/names_makemore.txt for Karpathy's list."""
-    return os.path.join(ROOT, os.environ.get("NAMES_FILE", "data/names.txt"))
+    return os.path.join(ROOT, "data", "names.txt")
 
 
 def env_data():

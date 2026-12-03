@@ -1,5 +1,5 @@
 """Topic: bigram. Predict the next letter from only the current letter. Run:  python prep.py check bigram
-data/names.txt: ~28,000 Indian first names, one per line, lowercase (cleaned from indic-name-forge, MIT). Karpathy's list is data/names_makemore.txt (set NAMES_FILE=data/names_makemore.txt to use it)."""
+data/names.txt: ~28,000 Indian first names, one per line, lowercase (cleaned from indic-name-forge, MIT)."""
 import torch
 
 

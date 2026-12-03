@@ -1095,7 +1095,6 @@ ahzab
 aida
 aidah
 aidan
-aiden
 aidh
 aieshya
 aiesya
@@ -4316,7 +4315,6 @@ daneen
 daneer
 dani
 danial
-daniel
 danika
 danila
 danish
@@ -4435,7 +4433,6 @@ daulat
 davashish
 dave
 daveena
-david
 davin
 davinderpreet
 dawa
@@ -4520,7 +4517,6 @@ debasmita
 debjani
 debjit
 debopriya
-deborah
 debosmita
 debprasad
 debpratim
@@ -5811,7 +5807,6 @@ elilvendan
 elina
 elisha
 eliza
-elizabeth
 ella
 ellora
 ellu
@@ -5825,11 +5820,9 @@ emani
 embeka
 embica
 embika
-emily
 emir
 emjarra
 emjiara
-emma
 emon
 emran
 enaen
@@ -6032,7 +6025,6 @@ eta
 etash
 etasha
 etebar
-ethan
 ethiraj
 etibar
 ettaleen
@@ -6982,7 +6974,6 @@ govinesh
 gowri
 gowshik
 gowtham
-grace
 grahil
 grahin
 grahish
@@ -7511,7 +7502,6 @@ haniyan
 hanjabam
 hanna
 hannad
-hannah
 hannaian
 hannayn
 hanniyan
@@ -7585,7 +7575,6 @@ harbir
 harcharan
 harcharanjit
 harcharanpal
-hard
 hardas
 hardayal
 hardeep
@@ -9350,7 +9339,6 @@ jacinthie
 jacintiea
 jacintoj
 jackii
-jacob
 jad
 jada
 jadabendra
@@ -9710,7 +9698,6 @@ jameelah
 jameena
 jameerah
 jamena
-james
 jamia
 jamie
 jamil
@@ -10138,7 +10125,6 @@ jayay
 jaychand
 jayda
 jaydeep
-jayden
 jaydev
 jaydip
 jayditya
@@ -10584,7 +10570,6 @@ johaar
 johan
 johara
 johi
-john
 johnny
 johnsvi
 johra
@@ -11347,7 +11332,6 @@ kareef
 kareem
 kareema
 kareena
-karen
 karhik
 kari
 karida
@@ -11622,7 +11606,6 @@ kayani
 kayansh
 kayenpaibam
 kaykaus
-kayla
 kaynat
 kayomi
 kayosh
@@ -11745,7 +11728,6 @@ kevalya
 kevanshi
 kevat
 kevika
-kevin
 kevit
 kevlina
 kevvin
@@ -12998,7 +12980,6 @@ lhamu
 lhingneichong
 lhingneikim
 lhingneilam
-liam
 lian
 liaquat
 liba
@@ -13107,7 +13088,6 @@ locy
 lodhi
 logachandran
 logambal
-logan
 loganathan
 loganayaki
 logenthiran
@@ -14283,7 +14263,6 @@ margi
 margshi
 margu
 marhabah
-maria
 mariam
 mariammal
 mariappan
@@ -14293,7 +14272,6 @@ marichi
 marichika
 marid
 maridah
-marie
 mariha
 mariichi
 marimuthu
@@ -14325,7 +14303,6 @@ marsha
 marshan
 martand
 martanda
-martha
 marthand
 marthika
 martiza
@@ -14345,7 +14322,6 @@ marvi
 marwa
 marwah
 marwan
-mary
 marya
 maryada
 maryam
@@ -15749,7 +15725,6 @@ namyla
 nanak
 nanakdev
 nanaki
-nancy
 nand
 nandagopal
 nandak
@@ -15955,7 +15930,6 @@ natabhairavi
 natakapriya
 natali
 natalia
-natalie
 natalya
 natam
 natara
@@ -17333,7 +17307,6 @@ palwinderpal
 pamba
 pambavasan
 pameela
-pamela
 pamir
 pampa
 pampha
@@ -20515,7 +20488,6 @@ rootra
 rooyi
 rosa
 rosayya
-rose
 roshana
 roshanak
 roshandeep
@@ -20709,7 +20681,6 @@ rushali
 rushama
 rushati
 rushda
-ruth
 saabir
 saabira
 saachar
@@ -21208,7 +21179,6 @@ sahya
 sai
 saib
 saicharan
-said
 saidul
 saif
 saifan
@@ -21394,7 +21364,6 @@ samani
 samant
 samanta
 samanth
-samantha
 samanvey
 samanvi
 samanvita
@@ -21904,7 +21873,6 @@ sarad
 sarada
 saradha
 sarae
-sarah
 saraj
 sarakshi
 saral
@@ -22794,7 +22762,6 @@ sharndeep
 sharnie
 sharokh
 sharol
-sharon
 sharoon
 sharu
 sharul
@@ -24308,7 +24275,6 @@ thoibi
 thoidingjam
 thokchom
 tholakshi
-thomas
 thomogna
 thongam
 thongbam
@@ -25955,7 +25921,6 @@ vicharleen
 vicitra
 vicknesh
 vicky
-victoria
 vida
 vidanth
 vidarbh
